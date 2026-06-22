@@ -95,8 +95,8 @@ More projects will be added as I continue learning.
 
 # 🏆 Certifications
 
-- ** [Technical Support Fundamentals] (https://github.com/Yandel-castillo/Portfolio/blob/main/Certifications/Techinical%20Support%20Fundamentals.jpeg)**
-- ** [Cisco Network Architecture Fundamentals] (https://github.com/Yandel-castillo/Portfolio/blob/main/Certifications/Network-Architecture-fundamentals.jpeg)**
+- ** [Technical Support Fundamentals](https://github.com/Yandel-castillo/Portfolio/blob/main/Certifications/Techinical%20Support%20Fundamentals.jpeg)**
+- ** [Cisco Network Architecture Fundamentals](https://github.com/Yandel-castillo/Portfolio/blob/main/Certifications/Network-Architecture-fundamentals.jpeg)**
 
 Currently studying:
 
