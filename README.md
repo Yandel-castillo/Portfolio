@@ -145,7 +145,7 @@ Designed and configured a small business network using Cisco Packet Tracer.
 **Skills Demonstrated**
 
 - Router configuration
-- DHCP**➡️ [Download Resume](https://github.com/YOURUSERNAME/IT-Portfolio/raw/main/resume/Yandel_Castillo_Resume.pdf)**
+- DHCP
 - VLANs
 - Static IP addressing
 - Network troubleshooting
