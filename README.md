@@ -2,6 +2,12 @@
 
 Welcome to my IT Portfolio!
 
+# 👋 Hi, I'm Yandel Castillo
+
+## Aspiring IT Support Technician | Networking | Windows | Linux | Future Security Analyst
+
+Welcome to my IT Portfolio! 
+
 This repository serves as a central hub for the hands-on labs, technical projects, troubleshooting documentation, and certifications I've completed while building my career in Information Technology.
 
 My goal is to continuously develop practical skills in IT Support, Networking, System Administration, and Cybersecurity through real-world projects and home lab environments.
@@ -127,6 +133,47 @@ Every project in this portfolio includes:
 - Challenges Encountered
 - Troubleshooting Process
 - Lessons Learned
+
+## 📂 Featured Projects
+
+---
+
+### 🌐 Office Network Design
+
+Designed and configured a small business network using Cisco Packet Tracer.
+
+**Skills Demonstrated**
+
+- Router configuration
+- DHCP
+- VLANs
+- Static IP addressing
+- Network troubleshooting
+
+🔗 Repository:
+https://github.com/Yandel-castillo/Cisco-Networking-Lab
+
+---
+
+### 🖥️ Windows Troubleshooting Lab
+
+A collection of common Windows support scenarios with step-by-step troubleshooting and documentation.
+
+**Skills Demonstrated**
+
+- Event Viewer
+- Device Manager
+- Command Prompt
+- Windows Networking
+- Problem Solving
+
+🔗 Repository:
+https://github.com/Yandel-castillo/windows-troubleshooting-lab
+
+
+## 📄 Resume
+
+Download my latest resume here.
 
 ---
 
