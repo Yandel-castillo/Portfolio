@@ -1,4 +1,4 @@
-# 💻 IT Portfolio - Yandel Castillo
+**➡️ [Download Resume](https://github.com/YOURUSERNAME/IT-Portfolio/raw/main/resume/Yandel_Castillo_Resume.pdf)**# 💻 IT Portfolio - Yandel Castillo
 
 Welcome to my IT Portfolio!
 
@@ -173,7 +173,8 @@ https://github.com/Yandel-castillo/windows-troubleshooting-lab
 
 ## 📄 Resume
 
-Download my latest resume here.
+Download my latest resume here:
+https://github.com/Yandel-castillo/Portfolio/blob/main/Yandel_Castillo_Updated.pdf
 
 ---
 
