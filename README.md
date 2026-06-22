@@ -174,7 +174,7 @@ https://github.com/Yandel-castillo/windows-troubleshooting-lab
 ## 📄 Resume
 
 Download my latest resume here:
-https://github.com/Yandel-castillo/Portfolio/blob/main/Yandel_Castillo_Updated.pdf
+https://github.com/Yandel-castillo/Portfolio/blob/main/Yandel_Castillo_Updated.pdf 
 
 ---
 
