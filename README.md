@@ -1,4 +1,4 @@
-**➡️ [Download Resume](https://github.com/YOURUSERNAME/IT-Portfolio/raw/main/resume/Yandel_Castillo_Resume.pdf)**# 💻 IT Portfolio - Yandel Castillo
+# 💻 IT Portfolio - Yandel Castillo
 
 Welcome to my IT Portfolio!
 
@@ -145,7 +145,7 @@ Designed and configured a small business network using Cisco Packet Tracer.
 **Skills Demonstrated**
 
 - Router configuration
-- DHCP
+- DHCP**➡️ [Download Resume](https://github.com/YOURUSERNAME/IT-Portfolio/raw/main/resume/Yandel_Castillo_Resume.pdf)**
 - VLANs
 - Static IP addressing
 - Network troubleshooting
@@ -174,7 +174,7 @@ https://github.com/Yandel-castillo/windows-troubleshooting-lab
 ## 📄 Resume
 
 Download my latest resume here:
-https://github.com/Yandel-castillo/Portfolio/blob/main/Yandel_Castillo_Updated.pdf 
+**➡️ [Download Resume](https://github.com/Yandel-castillo/Portfolio/blob/main/Yandel_Castillo_Updated.pdf )**
 
 ---
 
