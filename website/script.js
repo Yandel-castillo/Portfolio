@@ -81,7 +81,8 @@
     l.rel = 'noopener noreferrer';
     document.getElementById('row-linkedin').hidden = false;
   }
-  var contactNote = document.getElementById('contact-note');`r`n  if (any && contactNote) contactNote.hidden = true;
+  var contactNote = document.getElementById('contact-note');
+  if (any && contactNote) contactNote.hidden = true;
 
   // Illustrative alert queue: made-up sample text only
   var log = document.getElementById('log');
