@@ -13,12 +13,12 @@ I’m an IT support professional building toward security operations. My experie
 | --- | --- |
 | [Cisco Networking Lab](https://github.com/Yandel-castillo/Cisco-Networking-Lab) | Packet Tracer topology setup, IPv4 configuration, connectivity checks, and troubleshooting with Cisco IOS. |
 | [Windows Troubleshooting Lab](https://github.com/Yandel-castillo/windows-troubleshooting-lab) | A repeatable workflow for checking IP configuration, internet connectivity, and DNS with built-in tools. |
-| Splunk SIEM and security monitoring labs | Training exercises reviewing security events and authentication activity, correlating event details, and documenting findings. |
+| [Splunk Password-Guessing Triage Lab](Labs/Splunk-Suspicious-Login/README.md) | Splunk Cloud analysis of Microsoft 365 audit events: failed-login aggregation, outcome checks, burst analysis, timestamp handling, and anonymized evidence. |
 | Snort network security lab | Training exercise analyzing packet captures and security alerts, then applying firewall rules to block suspicious traffic. |
 | Cybersecurity Risk Assessment Analyst — Growth Partner AI / Riipen | Employer-sponsored project assessing document-sharing and AI-assisted workflows for privacy, information security, and data exposure risks. |
 | YTS Repair Management System | Google Sheets and Apps Script project for service records, repair status, and workflow tracking. |
 
-The Splunk, Snort, and risk-assessment work above was completed through training or a sponsored project. The public repositories currently linked here are the Cisco and Windows labs.
+The Splunk analysis uses a public training dataset. The Snort work is a training exercise, and the risk-assessment work was completed through a sponsored project.
 
 ## Skills
 
