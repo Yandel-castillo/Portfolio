@@ -34,13 +34,19 @@ The Splunk analysis uses a public training dataset. The Snort work is a training
 - **Volunteers of America — Front Desk Monitor:** Followed security and emergency procedures, documented incidents, and coordinated escalations while protecting confidential information.
 - **Customer-facing support:** Supported customers and staff with technology and operational issues in retail, pharmacy, and residential settings.
 
+## Certifications
+
+| Certification | Provider | Evidence |
+| --- | --- | --- |
+| Google Cybersecurity Professional Certificate | Google / Coursera | [View certificate (PDF)](Certifications/Google-Cybersecurity-Professional-Certificate.pdf) |
+| Google IT Support Professional Certificate | Google / Coursera | [View certificate (PDF)](Certifications/Google-IT-Support-Professional-Certificate.pdf) |
+| Network Architecture Fundamentals | Cisco / Coursera | [View certificate](Certifications/Cisco-Network-Architecture-Fundamentals.jpeg) |
+| Technical Support Fundamentals | Google / Coursera | [View certificate](Certifications/Google-Technical-Support-Fundamentals.jpeg) |
+
 ## Training and credentials
 
 - Per Scholas cybersecurity training — 400+ hours of hands-on training in SIEM and log analysis, incident response, network security, Windows and Linux security, authentication, and access control.
-- Google Cybersecurity Professional Certificate
-- Google IT Support Professional Certificate
 - Cisco Introduction to Cybersecurity
-- Cisco Network Architecture Fundamentals
 - Google: Automate Cybersecurity Tasks with Python
 - Linux Unhatched
 - CompTIA Security+ — studying
