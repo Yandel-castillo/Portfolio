@@ -1,194 +1,56 @@
-# 💻 IT Portfolio - Yandel Castillo
+# Yandel Castillo | IT Support & Cybersecurity Portfolio
 
-Welcome to my IT Portfolio!
+**IT Support Technician | Aspiring SOC Analyst**  
+New York, NY · [LinkedIn](https://www.linkedin.com/in/yandel-castillo/) · [Email](mailto:yandel.castillo759@gmail.com)
 
-# 👋 Hi, I'm Yandel Castillo
+I’m an IT support professional building toward security operations. My experience includes Windows and Linux troubleshooting, endpoint support, technical documentation, and hands-on cybersecurity training in SIEM monitoring, log analysis, network security, and incident triage.
 
-## Aspiring IT Support Technician | Networking | Windows | Linux | Future Security Analyst
+[View my resume](Resume/Yandel_Castillo_Updated.pdf)
 
-Welcome to my IT Portfolio! 
+## Featured work
 
-This repository serves as a central hub for the hands-on labs, technical projects, troubleshooting documentation, and certifications I've completed while building my career in Information Technology.
+| Project | What it demonstrates |
+| --- | --- |
+| [Cisco Networking Lab](https://github.com/Yandel-castillo/Cisco-Networking-Lab) | Packet Tracer topology setup, IPv4 configuration, connectivity checks, and troubleshooting with Cisco IOS. |
+| [Windows Troubleshooting Lab](https://github.com/Yandel-castillo/windows-troubleshooting-lab) | A repeatable workflow for checking IP configuration, internet connectivity, and DNS with built-in tools. |
+| Splunk SIEM and security monitoring labs | Training exercises reviewing security events and authentication activity, correlating event details, and documenting findings. |
+| Snort network security lab | Training exercise analyzing packet captures and security alerts, then applying firewall rules to block suspicious traffic. |
+| Cybersecurity Risk Assessment Analyst — Growth Partner AI / Riipen | Employer-sponsored project assessing document-sharing and AI-assisted workflows for privacy, information security, and data exposure risks. |
+| YTS Repair Management System | Google Sheets and Apps Script project for service records, repair status, and workflow tracking. |
 
-My goal is to continuously develop practical skills in IT Support, Networking, System Administration, and Cybersecurity through real-world projects and home lab environments.
+The Splunk, Snort, and risk-assessment work above was completed through training or a sponsored project. The public repositories currently linked here are the Cisco and Windows labs.
 
----
+## Skills
 
-# 👨‍💻 About Me
+- **Security operations:** SIEM monitoring, Splunk, log analysis, security event review, incident triage fundamentals, threat detection concepts, phishing awareness
+- **Network security:** TCP/IP, DNS, DHCP, IP addressing, Wi-Fi, routers and switches, ACLs, zone-based policy firewall concepts, RADIUS, TACACS+, NetFlow, Snort, packet captures
+- **Systems:** Windows 10/11, Windows Server, Linux, endpoint troubleshooting, system logs, malware removal, software installation, data migration
+- **Tools and scripting:** Splunk, Snort, OpenSSL, JCryptTool, Cisco Packet Tracer, PowerShell, Command Prompt, Python fundamentals, Google Apps Script
+- **IT support:** Help desk support, hardware and software troubleshooting, user communication, ticket documentation, escalation, remote support
 
-I am an aspiring IT Support professional with a passion for solving technical problems and continuously learning new technologies.
+## Experience highlights
 
-I'm currently building hands-on experience by creating home labs, documenting troubleshooting processes, and completing networking and cybersecurity projects.
+- **Yandel Tech Solutions — Owner / IT Support Technician:** Troubleshoot Windows and Linux systems, endpoints, networking, printers, and software; document support work; and organize service records with Google Sheets and Apps Script.
+- **Volunteers of America — Front Desk Monitor:** Followed security and emergency procedures, documented incidents, and coordinated escalations while protecting confidential information.
+- **Customer-facing support:** Supported customers and staff with technology and operational issues in retail, pharmacy, and residential settings.
 
-My long-term goal is to transition into Cybersecurity as a Security Analyst after establishing a strong foundation in IT Support and Systems Administration.
+## Training and credentials
 
----
+- Per Scholas cybersecurity training — 400+ hours of hands-on training in SIEM and log analysis, incident response, network security, Windows and Linux security, authentication, and access control.
+- Google Cybersecurity Professional Certificate
+- Google IT Support Professional Certificate
+- Cisco Introduction to Cybersecurity
+- Cisco Network Architecture Fundamentals
+- Google: Automate Cybersecurity Tasks with Python
+- Linux Unhatched
+- CompTIA Security+ — studying
 
-# 🎯 Portfolio Goals
+## Current focus
 
-This portfolio demonstrates my ability to:
+Deepening practical SOC skills through security event triage, network traffic analysis, Windows and Linux administration, and Python automation.
 
-- Troubleshoot technical issues
-- Configure and document networks
-- Install and manage Windows and Linux systems
-- Build virtual lab environments
-- Practice system administration
-- Learn cybersecurity fundamentals
-- Create clear technical documentation
+## Contact
 
----
-
-# 🛠 Technical Skills
-
-## Operating Systems
-- Windows
-- Linux
-
-## Networking
-- IP Addressing
-- Subnetting
-- DHCP
-- DNS
-- VLANs
-- Router & Switch Configuration
-- Cisco Packet Tracer
-
-## IT Support
-- Hardware Troubleshooting
-- Software Installation
-- Windows Troubleshooting
-- User Account Management
-- Remote Support
-- Technical Documentation
-
-## Security
-- Security Best Practices
-- Linux Permissions
-- Authentication
-- Basic Network Security
-- Phishing Awareness
-
-## Tools
-- Git & GitHub
-- Cisco Packet Tracer
-- VirtualBox
-- VMware
-- PowerShell
-- Windows Command Prompt
-- Linux Terminal
-- Microsoft Office
-
----
-
-
-# 📚 Current Projects
-
-- Home Network Design (Cisco Packet Tracer)
-- Windows Virtual Machine Lab
-- Linux Administration Lab
-- Troubleshooting Documentation
-- Networking Practice Labs
-
-More projects will be added as I continue learning.
-
----
-
-# 🏆 Certifications
-
-- **[Technical Support Fundamentals](https://github.com/Yandel-castillo/Portfolio/blob/main/Certifications/Techinical%20Support%20Fundamentals.jpeg)**
-- **[Cisco Network Architecture Fundamentals](https://github.com/Yandel-castillo/Portfolio/blob/main/Certifications/Network-Architecture-fundamentals.jpeg)**
-
-Currently studying:
-
-- Microsoft Learn
-- Windows Administration
-- PowerShell
-- Networking
-- Cybersecurity Fundamentals
-
----
-
-# 📈 Currently Learning
-
-- Windows Administration
-- Active Directory
-- PowerShell
-- Azure Fundamentals
-- Microsoft Entra ID
-- IT Support Best Practices
-- Security Operations
-- Linux Administration
-
----
-
-# 📌 Project Documentation
-
-Every project in this portfolio includes:
-
-- Project Overview
-- Objectives
-- Technologies Used
-- Step-by-Step Configuration
-- Screenshots
-- Challenges Encountered
-- Troubleshooting Process
-- Lessons Learned
-
-## 📂 Featured Projects
-
----
-
-### 🌐 Office Network Design
-
-Designed and configured a small business network using Cisco Packet Tracer.
-
-**Skills Demonstrated**
-
-- Router configuration
-- DHCP
-- VLANs
-- Static IP addressing
-- Network troubleshooting
-
-🔗 Repository:
-https://github.com/Yandel-castillo/Cisco-Networking-Lab
-
----
-
-### 🖥️ Windows Troubleshooting Lab
-
-A collection of common Windows support scenarios with step-by-step troubleshooting and documentation.
-
-**Skills Demonstrated**
-
-- Event Viewer
-- Device Manager
-- Command Prompt
-- Windows Networking
-- Problem Solving
-
-🔗 Repository:
-https://github.com/Yandel-castillo/windows-troubleshooting-lab
-
-
-## 📄 Resume
-
-Download my latest resume here:
-**➡️ [Download Resume](https://github.com/Yandel-castillo/Portfolio/blob/main/Resume/Yandel_Castillo_Updated.pdf)**
-
----
-
-# 📫 Connect With Me
-
-LinkedIn:
-https://www.linkedin.com/in/yandel-castillo/
-
-GitHub:
-https://github.com/Yandel-castillo
-
-Email:
-yandel.castillo759@gmail.com
-
----
-
-Thank you for taking the time to review my portfolio. I am committed to continuous learning and enjoy documenting my progress as I build practical experience in Information Technology.
+- [LinkedIn](https://www.linkedin.com/in/yandel-castillo/)
+- [GitHub profile](https://github.com/Yandel-castillo)
+- [Email Yandel](mailto:yandel.castillo759@gmail.com)
