@@ -1,9 +1,9 @@
-# Yandel Castillo | IT Support & Cybersecurity Portfolio
+# Yandel Castillo | Cybersecurity Professional Portfolio
 
-**IT Support Technician | Aspiring SOC Analyst**  
+**Cybersecurity Professional**  
 New York, NY · [LinkedIn](https://www.linkedin.com/in/yandel-castillo/) · [Email](mailto:yandel.castillo759@gmail.com)
 
-I’m an IT support professional building toward security operations. My experience includes Windows and Linux troubleshooting, endpoint support, technical documentation, and hands-on cybersecurity training in SIEM monitoring, log analysis, network security, and incident triage.
+I’m a cybersecurity professional with an IT support background, building hands-on experience in SIEM monitoring, log analysis, network security, and incident triage. My experience includes Windows and Linux troubleshooting, endpoint support, and technical documentation.
 
 [View my resume](Resume/Yandel_Castillo_Updated.pdf)
 
