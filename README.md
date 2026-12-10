@@ -42,13 +42,16 @@ The Splunk analysis uses a public training dataset. The Snort work is a training
 | Google IT Support Professional Certificate | Google / Coursera | [View certificate (PDF)](Certifications/Google-IT-Support-Professional-Certificate.pdf) |
 | Network Architecture Fundamentals | Cisco / Coursera | [View certificate](Certifications/Cisco-Network-Architecture-Fundamentals.jpeg) |
 | Technical Support Fundamentals | Google / Coursera | [View certificate](Certifications/Google-Technical-Support-Fundamentals.jpeg) |
+| Endpoint Security | Cisco Networking Academy | [View certificate (PDF)](Certifications/Endpoint-Security.pdf) |
+| Linux Unhatched | NDG | [View certificate (PDF)](Certifications/Linux-Unhatched.pdf) |
+| Network Defense | Per Scholas / Cisco Networking Academy | [View certificate (PDF)](Certifications/Network-Defense.pdf) |
+| Networking Basics | Per Scholas / Cisco Networking Academy | [View certificate (PDF)](Certifications/Networking-Basics.pdf) |
 
 ## Training and credentials
 
 - Per Scholas cybersecurity training — 400+ hours of hands-on training in SIEM and log analysis, incident response, network security, Windows and Linux security, authentication, and access control.
 - Cisco Introduction to Cybersecurity
 - Google: Automate Cybersecurity Tasks with Python
-- Linux Unhatched
 - CompTIA Security+ — studying
 
 ## Current focus
