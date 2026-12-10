@@ -1,6 +1,6 @@
 # Yandel Castillo | Cybersecurity Professional Portfolio
 
-**Cybersecurity Professional**  
+**Cybersecurity Professional**<br>
 New York, NY · [LinkedIn](https://www.linkedin.com/in/yandel-castillo/) · [Email](mailto:yandel.castillo759@gmail.com)
 
 I’m a cybersecurity professional with an IT support background, building hands-on experience in SIEM monitoring, log analysis, network security, and incident triage. My experience includes Windows and Linux troubleshooting, endpoint support, and technical documentation.
