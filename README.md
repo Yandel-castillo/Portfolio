@@ -7,6 +7,8 @@ I’m an IT support professional building toward security operations. My experie
 
 [View my resume](Resume/Yandel_Castillo_Updated.pdf)
 
+[View the live portfolio website](https://yandel-castillo-portfolio.netlify.app/) · [Browse website source](website/)
+
 ## Featured work
 
 | Project | What it demonstrates |
